@@ -16,5 +16,5 @@ There has to be a new branch for each user story. The technical tasks are develo
 
 The branch have to be named with the issue number.
 
-Each commit have to start with the issue number of the according technical task or the user story if it does not belong to an technical task.
+Each commit have to start with the issue number of the according technical task or the user story if it does not belong to an technical task. The rest of the message should summarize what was done and why.
 
