@@ -1,5 +1,3 @@
-# Developer guide
-
 ## Working with user stories
 
 Before working on a new user story, i.e. pulling it into the "In progress" section, the story needs to be cut into feasible technical tasks. The cutting could be done directly by the developers responsible for the implementation of the story and need not be done by all developers together.
