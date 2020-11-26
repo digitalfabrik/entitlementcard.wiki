@@ -10,7 +10,7 @@ The story is allowed to move on into the next section only if all of its technic
 
 ## Version control
 
-There has to be a new branch for each user story. The technical tasks are developed on an own branch each usually merged back by pull request.
+There has to be a branch for each technical tasks that are merged back to main by pull request.
 
 The branch have to be named with the issue number.
 
